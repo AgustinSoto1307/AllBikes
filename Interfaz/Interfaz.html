@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AllBikes</title>
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .navbar-custom {
+      background-color: #0056b3; /* Azul personalizado */
+    }
+    .navbar-custom .navbar-brand, 
+    .navbar-custom .nav-link, 
+    .navbar-custom .btn, 
+    .navbar-custom .form-inline input {
+      color: white;
+    }
+    .navbar-custom .btn {
+      margin-right: 10px;
+    }
+    .menu-buttons {
+      background-color: #f8f9fa;
+      padding: 10px 0;
+      text-align: center;
+    }
+    .menu-buttons .btn {
+      margin: 0 10px;
+    }
+    .filters-section {
+      background-color: #f4e1c1; /* Beige claro */
+      padding: 15px;
+      border-radius: 5px;
+    }
+    .color-circle {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 5px;
+    }
+    .footer {
+      background-color: #001f7a; /* Azul oscuro */
+      color: white;
+      padding: 20px;
+    }
+    .footer a {
+      color: #b5a8f9;
+    }
+    .footer a:hover {
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- Barra de navegación -->
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">AllBikes</a>
+      <div class="d-flex align-items-center">
+        <a href="../MiUsuario/MiUsuario.html" class="btn btn-outline-light">Mi Usuario</a>
+        <a href="../Registrarse/Registrarse.html" class="btn btn-outline-light">Registrarse</a>
+      </div>
+      <form class="form-inline ml-auto">
+        <input class="form-control mr-sm-2" type="search" placeholder="Buscar" aria-label="Buscar">
+        <button class="btn btn-outline-light" type="submit">Buscar</button>
+      </form>
+    </div>
+  </nav>
+  
+  <!-- Botones de navegación-->
+  <div class="menu-buttons" style="background-color: rgb(255, 255, 255);">
+    <a href="../Bicicletas/Bicicletas.html" class="btn btn-outline-primary">Bicicletas</a>
+    <a href="../SobreNosotros/SobreNosotros.html" class="btn btn-outline-success">Sobre Nosotros</a>
+    <a href="../Contacto/Contacto.html" class="btn btn-outline-info">Contacto</a>
+  </div>  
+
+  <!-- Contenido Principal -->
+  <div class="container my-4">
+    <div class="row">
+      <!-- Filtros -->
+      <aside class="col-md-3 filters-section">
+        <h5>Categorías</h5>
+        <ul class="list-unstyled">
+          <li><input type="checkbox"> MTB</li>
+          <li><input type="checkbox"> Fijas</li>
+          <li><input type="checkbox"> Eléctricas</li>
+          <li><input type="checkbox"> Urbanas</li>
+          <li><input type="checkbox"> Niños</li>
+          <li><input type="checkbox"> Ruta/Gravel</li>
+        </ul>
+        <h5>Rodados</h5>
+        <div>
+          <input type="checkbox"> 12 <br>
+          <input type="checkbox"> 16 <br>
+          <input type="checkbox"> 20 <br>
+          <input type="checkbox"> 24 <br>
+          <input type="checkbox"> 26 <br>
+          <input type="checkbox"> 28 <br>
+          <input type="checkbox"> 29
+        </div>
+        <h5>Talle</h5>
+        <select class="form-control mb-3">
+          <option>S (T16)</option>
+          <option>M (T17)</option>
+          <option>M (T18)</option>
+          <option>L (T19)</option>
+          <option>L (T20)</option>
+          <option>XL (T21)</option>
+          <option>T52</option>
+          <option>T54</option>
+        </select>
+        <h5>Color</h5>
+        <div>
+          <span class="color-circle" style="background-color: blue;"></span>
+          <span class="color-circle" style="background-color: yellow;"></span>
+          <span class="color-circle" style="background-color: white;"></span>
+          <span class="color-circle" style="background-color: rgb(31, 214, 242);"></span>
+          <span class="color-circle" style="background-color: grey;"></span>
+          <span class="color-circle" style="background-color: purple;"></span>
+          <span class="color-circle" style="background-color: orange;"></span>
+          <span class="color-circle" style="background-color: black;"></span>
+          <span class="color-circle" style="background-color: red;"></span>
+          <span class="color-circle" style="background-color: rgb(243, 15, 197);"></span>
+          <span class="color-circle" style="background-color: green;"></span>
+        </div>
+      </aside>
+
+      <!-- Productos -->
+         <main class="col-md-9">
+            <h3 class="text-center">Nuestros productos más destacados</h3>
+            <div class="row">
+              <!-- Producto 1 -->
+              <div class="col-md-4 mb-4">
+                <div class="card">
+                  <img src="https://biciperetti.com.ar/wp-content/uploads/2022/11/17192-NG7BA7RJ11-1-300x300.jpg" class="card-img-top" alt="SLP 10 Pro R29 2025">
+                  <div class="card-body">
+                    <h5 class="card-title">SLP 10 Pro R29 2025</h5>
+                    <p class="text-danger">$315,000</p>
+                    <a href="#" class="btn btn-primary">Comprar</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Producto 2 -->
+              <div class="col-md-4 mb-4">
+                <div class="card">
+                  <img src="https://biciperetti.com.ar/wp-content/uploads/2024/09/17191-NG7VR4VR5-1-300x300.jpg" class="card-img-top" alt="SLP 5 Pro R29 2025">
+                  <div class="card-body">
+                    <h5 class="card-title">SLP 5 Pro R29 2025</h5>
+                    <p class="text-danger">$15,000</p>
+                    <a href="#" class="btn btn-primary">Comprar</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Producto 3 -->
+              <div class="col-md-4 mb-4">
+                <div class="card">
+                  <img src="https://biciperetti.com.ar/wp-content/uploads/2021/08/17222-GI11NG7BA5-1-300x300.jpg" class="card-img-top" alt="SLP 25 Pro R29 2025">
+                  <div class="card-body">
+                    <h5 class="card-title">SLP 25 Pro R29 2025</h5>
+                    <p class="text-danger">$540,000</p>
+                    <a href="#" class="btn btn-primary">Comprar</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Producto 4 -->
+              <div class="col-md-4 mb-4">
+                <div class="card">
+                  <img src="https://biciperetti.com.ar/wp-content/uploads/2023/02/SLP10LADY-NELI-300x300.jpg" class="card-img-top" alt="SLP 10 Lady R29">
+                  <div class="card-body">
+                    <h5 class="card-title">SLP 10 Lady R29</h5>
+                    <p class="text-danger">$32,000</p>
+                    <a href="#" class="btn btn-primary">Comprar</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Producto 5 -->
+              <div class="col-md-4 mb-4">
+                <div class="card">
+                  <img src="https://biciperetti.com.ar/wp-content/uploads/2022/02/DSC_4856-22-300x300.jpg" class="card-img-top" alt="Guantes térmicos">
+                  <div class="card-body">
+                    <h5 class="card-title">SLP 10 Lady R29</h5>
+                    <p class="text-danger">$5,000</p>
+                    <a href="#" class="btn btn-primary">Comprar</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Producto 6 -->
+              <div class="col-md-4 mb-4">
+                <div class="card">
+                  <img src="https://biciperetti.com.ar/wp-content/uploads/2024/07/16797-2-300x300.jpg" class="card-img-top" alt="Kit de reparación">
+                  <div class="card-body">
+                    <h5 class="card-title">Candado con cadena 10x900 SLP</h5>
+                    <p class="text-danger">$8,000</p>
+                    <a href="#" class="btn btn-primary">Comprar</a>
+                  </div>
+                </div>
+              </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer text-center">
+    <p>Unite a nuestra comunidad. ¡Mantente al tanto de lanzamientos y promociones!</p>
+    <p>Contacto: 2995789342 | Dirección: Naciones Unidas 1340</p>
+    <div>
+      <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">YouTube</a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="Interfaz.js"></script>
+</body>
+</html>
